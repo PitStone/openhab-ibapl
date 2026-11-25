@@ -46,16 +46,13 @@
         <sourceEncoding>UTF-8</sourceEncoding>
         <karaf.version>4.3.7</karaf.version>
 
-        <jmdns.version>3.6.2</jmdns.version>
         <jnhw.version>3.0.0</jnhw.version>
         <spsw.version>3.2.0-SNAPSHOT</spsw.version>
 
         <fhz4j.version>2.2.0-SNAPSHOT</fhz4j.version>
-        <onewire4j.version>1.1.1-SNAPSHOT</onewire4j.version>
         <openv4j.version>0.2.0-SNAPSHOT</openv4j.version>
 
         <openhab.fhz4j.version>${project.version}</openhab.fhz4j.version>
-        <openhab.onewire4j.version>${project.version}</openhab.onewire4j.version>
         <openhab.openv4j.version>${project.version}</openhab.openv4j.version>
         <openhab.version>5.1.0</openhab.version>
         <osgi.version>8.0.0</osgi.version>
@@ -67,8 +64,6 @@
 
     <modules>
         <module>de.ibapl.openhab.binding.fhz4j</module>
-        <module>de.ibapl.openhab.binding.onewire4j</module>
-        <module>de.ibapl.openhab.binding.zendure</module>
         <module>oh-ibapl-kar</module>
     </modules>
 
@@ -332,11 +327,6 @@
                 <version>${fhz4j.version}</version>
             </dependency>
             <dependency>
-                <groupId>de.ibapl.onewire4j</groupId>
-                <artifactId>de.ibapl.onewire4j</artifactId>
-                <version>${onewire4j.version}</version>
-            </dependency>
-            <dependency>
                 <groupId>de.ibapl.openv4j</groupId>
                 <artifactId>de.ibapl.openv4j.core</artifactId>
                 <version>${openv4j.version}</version>
@@ -405,11 +395,6 @@
                 <groupId>org.eclipse.jetty</groupId>
                 <artifactId>jetty-client</artifactId>
                 <version>12.1.4</version>
-            </dependency>
-            <dependency>
-                <groupId>org.jmdns</groupId>
-                <artifactId>jmdns</artifactId>
-                <version>${jmdns.version}</version>
             </dependency>
             <dependency>
                 <groupId>com.google.code.gson</groupId>
