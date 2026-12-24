@@ -29,27 +29,6 @@
         <bundle>mvn:de.ibapl.fhz4j/de.ibapl.fhz4j.parser.cul/${fhz4j.version}</bundle>
         <bundle>mvn:de.ibapl.openhab.binding/de.ibapl.openhab.binding.fhz4j/${openhab.fhz4j.version}</bundle>
     </feature>
-    <feature name="openhab-binding-onewire4j" version="${openhab.onewire4j.version}" description="OneWire4J OH Binding">
-        <feature>openhab-runtime-base</feature>
-        <feature>de.ibapl.spsw.jnhwprovider</feature>
-        <feature>de.ibapl.spsw.jniprovider</feature>
-        <bundle>mvn:de.ibapl.onewire4j/de.ibapl.onewire4j/${onewire4j.version}</bundle>
-        <bundle>mvn:de.ibapl.openhab.binding/de.ibapl.openhab.binding.onewire4j/${openhab.onewire4j.version}</bundle>
-    </feature>
-    <!--feature name="openhab-binding-openv4j" version="${openhab.openv4j.version}" description="OpenV4J OH Binding"-->
-    <!--feature>openhab-runtime-base</feature-->
-    <!--bundle>mvn:de.ibapl.spsw/de.ibapl.spsw.api/${spsw.version}</bundle-->
-    <!--bundle>mvn:de.ibapl.openv4j/de.ibapl.openv4j.core/${openv4j.version}</bundle-->
-    <!--bundle>mvn:de.ibapl.openhab/de.ibapl.openhab.binding.openv4j/${openhab.openv4j.version}</bundle-->
-    <feature name="openhab-binding-zendure" version="${project.version}" description="Zendure OH Binding">
-        <feature>openhab-runtime-base</feature>
-        <!--feature>openhab-tp.gson</feature-->
-        <!--bundle>mvn:com.google.code.gson/gson/${gson.version}</bundle-->
-        <!--bundle>mvn:com.google.code.gson/gson/${gson.version}</bundle-->
-        <feature dependency="true">openhab.tp-gson</feature>
-        <bundle>mvn:org.jmdns/jmdns/${jmdns.version}</bundle>
-        <bundle>mvn:org.openhab.binding/org.openhab.binding.zendure/${project.version}</bundle>
-    </feature>
 	
 <!-- aggregated features -->
 </features>
